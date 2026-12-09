@@ -127,13 +127,19 @@ struct HomeView: View {
                         HStack {
                             Button { monthOffset -= 1 } label: {
                                 Image(systemName: "chevron.left")
+                                    .frame(width: 44, height: 36)
+                                    .contentShape(Rectangle())
                             }
+                            .buttonStyle(.plain)
                             Spacer()
                             Text(monthTitle(shownMonth)).font(.headline)
                             Spacer()
                             Button { monthOffset += 1 } label: {
                                 Image(systemName: "chevron.right")
+                                    .frame(width: 44, height: 36)
+                                    .contentShape(Rectangle())
                             }
+                            .buttonStyle(.plain)
                             .disabled(monthOffset >= 0)
                         }
                         HStack(alignment: .firstTextBaseline) {
@@ -358,13 +364,19 @@ struct StatsView: View {
                     HStack {
                         Button { monthOffset -= 1 } label: {
                             Image(systemName: "chevron.left")
+                                .frame(width: 44, height: 36)
+                                .contentShape(Rectangle())
                         }
+                        .buttonStyle(.plain)
                         Spacer()
                         Text(monthTitle(shownMonth)).font(.headline)
                         Spacer()
                         Button { monthOffset += 1 } label: {
                             Image(systemName: "chevron.right")
+                                .frame(width: 44, height: 36)
+                                .contentShape(Rectangle())
                         }
+                        .buttonStyle(.plain)
                         .disabled(monthOffset >= 0)
                     }
                     HStack {
