@@ -9,12 +9,14 @@ targets:
     platform: iOS
     sources:
       - Ledger/LedgerApp.swift
+      - Ledger/Assets.xcassets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.qhmu.ledger
         CODE_SIGN_STYLE: Manual
         DEVELOPMENT_TEAM: ""
         TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     info:
       path: Ledger/Info.plist
       properties:
