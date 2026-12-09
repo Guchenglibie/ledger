@@ -13,6 +13,10 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
+      - name: 拉取 App 图标
+        run: |
+          mkdir -p Ledger/Assets.xcassets/AppIcon.appiconset
+          curl -fsSL https://source.yeyuxiao.top/ledger-icon.png -o Ledger/Assets.xcassets/AppIcon.appiconset/icon-1024.png
 
       - name: 安装 XcodeGen
         run: brew install xcodegen
